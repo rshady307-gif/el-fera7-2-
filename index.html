@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دعوة فرح | Sophia & Alexander</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Envelope Overlay -->
+    <div id="envelope-overlay" class="overlay">
+        <div class="dot-pattern"></div>
+        
+        <div class="hearts-container" id="hearts-container"></div>
+
+        <div class="envelope-wrapper" id="envelope-wrapper">
+            <div class="envelope">
+                <div class="env-body">
+                    <div class="env-inner-border"></div>
+                    <div class="env-center-deco">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                </div>
+                
+                <div class="env-flap left-flap">
+                    <div class="flap-content">
+                        <i class="fas fa-heart"></i>
+                        <p class="flap-name">Sophia</p>
+                        <p class="flap-amp">&</p>
+                        <p class="flap-name">Alexander</p>
+                    </div>
+                </div>
+                
+                <div class="env-flap right-flap">
+                    <div class="flap-content">
+                        <p class="flap-label">Wedding</p>
+                        <div class="flap-line"></div>
+                        <p class="flap-label">Invitation</p>
+                        <p class="flap-date">15.06.2025</p>
+                    </div>
+                </div>
+            </div>
+            
+            <p class="open-text" id="open-text">اضغط للفتح</p>
+        </div>
+    </div>
+
+    <!-- Main Website Content -->
+    <main id="main-content" class="hidden">
+        
+        <!-- WhatsApp Share Button -->
+        <button id="whatsapp-btn" class="whatsapp-btn">
+            <i class="fab fa-whatsapp"></i>
+            <span class="whatsapp-text">مشاركة</span>
+        </button>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="bg-pattern"></div>
+            <div class="hero-arch"></div>
+            <div class="hearts-bg" id="hearts-bg"></div>
+
+            <div class="hero-container">
+                <div class="hero-image-card">
+                    <img src="2ad2e035e6bbe9995497621acb185bd7.jpg" alt="Bride and Groom">
+                    <div class="hero-image-overlay"></div>
+                </div>
+
+                <div class="hero-text">
+                    <p class="hero-subtitle">We're getting married</p>
+                    <div class="hero-divider">
+                        <div class="line"></div>
+                        <i class="fas fa-heart"></i>
+                        <div class="line"></div>
+                    </div>
+
+                    <h1 class="hero-title">Sophia</h1>
+                    <div class="hero-amp">
+                        <div class="line"></div>
+                        <span>&</span>
+                        <div class="line"></div>
+                    </div>
+                    <h1 class="hero-title">Alexander</h1>
+
+                    <p class="hero-quote">"Two souls, one heart, one love forever"</p>
+                    
+                    <div class="hero-date">
+                        <i class="far fa-calendar"></i>
+                        <span>Saturday, June 15, 2025</span>
+                        <span class="dot">•</span>
+                        <i class="far fa-clock"></i>
+                        <span>7:00 PM</span>
+                    </div>
+
+                    <div class="countdown" id="countdown">
+                        <div class="countdown-box"><p class="cd-val" id="cd-days">00</p><p class="cd-label">Days</p></div>
+                        <div class="countdown-box"><p class="cd-val" id="cd-hours">00</p><p class="cd-label">Hours</p></div>
+                        <div class="countdown-box"><p class="cd-val" id="cd-mins">00</p><p class="cd-label">Mins</p></div>
+                        <div class="countdown-box"><p class="cd-val" id="cd-secs">00</p><p class="cd-label">Secs</p></div>
+                    </div>
+
+                    <button id="calendar-btn" class="btn-primary">
+                        <i class="fas fa-calendar-plus"></i>
+                        Add to Calendar
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Schedule Section -->
+        <section class="schedule-section">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-subtitle">The Flow</p>
+                    <h2 class="section-title">Wedding Schedule</h2>
+                    <div class="section-divider">
+                        <div class="line"></div>
+                        <i class="fas fa-star"></i>
+                        <div class="line"></div>
+                    </div>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <div class="timeline-time">6:00 PM</div>
+                            <div class="timeline-content">
+                                <h4>Arrival & Welcome</h4>
+                                <p>Drinks & canapés in the garden</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <div class="timeline-time">7:00 PM</div>
+                            <div class="timeline-content">
+                                <h4>Ceremony</h4>
+                                <p>Exchange of vows</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <div class="timeline-time">8:00 PM</div>
+                            <div class="timeline-content">
+                                <h4>Dinner & Toasts</h4>
+                                <p>Fine dining & speeches</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <div class="timeline-time">10:00 PM</div>
+                            <div class="timeline-content">
+                                <h4>Party Time</h4>
+                                <p>First dance & celebration</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Details Section -->
+        <section class="details-section">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-subtitle">Details</p>
+                    <h2 class="section-title">Celebration Details</h2>
+                    <div class="section-divider">
+                        <div class="line"></div>
+                        <i class="fas fa-heart"></i>
+                        <div class="line"></div>
+                    </div>
+                </div>
+
+                <div class="details-grid">
+                    <div class="detail-card venue-card">
+                        <div class="detail-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <h3>The Venue</h3>
+                        <p class="detail-sub">The Grand Ballroom</p>
+                        <p class="detail-text">Rosewood Garden Estate, Beverly Hills</p>
+                        <div class="map-container">
+                            <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=-118.4280%2C34.0720%2C-118.4160%2C34.0800&layer=mapnik&marker=34.0760%2C-118.4220" loading="lazy"></iframe>
+                            <a href="https://www.openstreetmap.org/?mlat=34.0760&mlon=-118.4220#map=15/34.0760/-118.4220" target="_blank" class="map-btn">
+                                <i class="fas fa-map-marker-alt"></i> View on Map
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="detail-card dress-card">
+                        <div class="detail-icon"><i class="fas fa-heart"></i></div>
+                        <h3>Dress Code</h3>
+                        <p class="detail-sub">Garden Elegance</p>
+                        <p class="detail-text">Earthy & Warm Tones</p>
+                        <div class="color-palette">
+                            <div class="color-item"><div class="color-swatch" style="background: #d4c4a8"></div><span>Beige</span></div>
+                            <div class="color-item"><div class="color-swatch" style="background: #c9a98e"></div><span>Mocha</span></div>
+                            <div class="color-item"><div class="color-swatch" style="background: #7a6b5d"></div><span>Taupe</span></div>
+                            <div class="color-item"><div class="color-swatch" style="background: #a08870"></div><span>Bronze</span></div>
+                        </div>
+                        <p class="dress-note">Gentlemen: Suit & tie. Ladies: Floor-length or cocktail dresses in earthy hues.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Song Section -->
+        <section class="song-section">
+            <div class="container narrow">
+                <div class="section-header">
+                    <p class="section-subtitle">From the Bride</p>
+                    <h2 class="section-title">Our Love Song</h2>
+                    <div class="section-divider">
+                        <div class="line"></div>
+                        <i class="fas fa-music"></i>
+                        <div class="line"></div>
+                    </div>
+                    <p class="section-desc">Sophia has chosen a special song for the evening. Press play to listen and feel the love.</p>
+                </div>
+
+                <div class="song-card">
+                    <div class="song-player">
+                        <button id="play-btn" class="play-btn"><i class="fas fa-play"></i></button>
+                        <div class="song-info">
+                            <p class="song-label">Bride's Pick</p>
+                            <p class="song-title">A Thousand Years</p>
+                            <p class="song-artist">Christina Perri</p>
+                        </div>
+                    </div>
+
+                    <div class="visualizer" id="visualizer"></div>
+
+                    <form id="song-form" class="song-form">
+                        <p class="form-label">Bride: Add a new song for guests to enjoy</p>
+                        <div class="form-grid">
+                            <input type="text" id="song-title-input" placeholder="Song name" required>
+                            <input type="text" id="song-artist-input" placeholder="Artist name" required>
+                        </div>
+                        <button type="submit" class="btn-primary">Add to Playlist</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- RSVP Section -->
+        <section class="rsvp-section">
+            <div class="container narrow">
+                <div class="section-header">
+                    <p class="section-subtitle">RSVP</p>
+                    <h2 class="section-title">Will You Join Us?</h2>
+                    <div class="section-divider">
+                        <div class="line"></div>
+                        <i class="fas fa-heart"></i>
+                        <div class="line"></div>
+                    </div>
+                </div>
+
+                <div class="rsvp-card">
+                    <form id="rsvp-form">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" id="rsvp-name" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Will you attend?</label>
+                            <div class="radio-group">
+                                <button type="button" class="radio-btn" data-value="attending">Joyfully Accepts</button>
+                                <button type="button" class="radio-btn" data-value="declined">Regretfully Declines</button>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn-primary">Send Response</button>
+                    </form>
+                </div>
+
+                <div id="rsvp-list" class="rsvp-list hidden">
+                    <p class="list-label">Guest Responses (<span id="rsvp-count">0</span>)</p>
+                    <div id="rsvp-items"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Wishes Section -->
+        <section class="wishes-section">
+            <div class="container narrow">
+                <div class="section-header">
+                    <p class="section-subtitle">Share Your Love</p>
+                    <h2 class="section-title">Wishes & Congratulation</h2>
+                    <div class="section-divider">
+                        <div class="line"></div>
+                        <i class="fas fa-paper-plane"></i>
+                        <div class="line"></div>
+                    </div>
+                    <p class="section-desc">Leave a heartfelt message for the happy couple to cherish forever.</p>
+                </div>
+
+                <div class="wishes-card">
+                    <form id="wish-form">
+                        <div class="form-group">
+                            <label>Your Name</label>
+                            <input type="text" id="wish-name" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Your Message</label>
+                            <textarea id="wish-message" placeholder="Write your heartfelt wishes here..." rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Send Wishes</button>
+                    </form>
+                </div>
+
+                <div id="wish-list" class="wish-list hidden">
+                    <p class="list-label">Guest Wishes (<span id="wish-count">0</span>)</p>
+                    <div id="wish-items"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-divider">
+                <div class="line"></div>
+                <i class="fas fa-heart"></i>
+                <div class="line"></div>
+            </div>
+            <p class="footer-names">Sophia & Alexander</p>
+            <p class="footer-date">June 15, 2025</p>
+            <p class="footer-credit">Crafted with Love</p>
+        </footer>
+    </main>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
